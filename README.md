@@ -84,31 +84,6 @@ Memory Location 4501H = 78H
 Decimal Output = 120
 ```
 
-(Keil output screenshot can be inserted here)
-
----
-
-## MANUAL CALCULATIONS
-
-Given number = 5
-
-\[
-5! = 5 \times 4 \times 3 \times 2 \times 1
-\]
-
-\[
-5! = 120
-\]
-
-Converting decimal to hexadecimal:
-
-\[
-120_{10} = 78_{16}
-\]
-
-Therefore,
-
-**Final Output = 78H (120 in decimal)**
 
 ---
 
